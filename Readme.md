@@ -13,4 +13,4 @@ https://github.com/perixtar/Tech-OA-Interview-Questions
 
 # System Design Questions
 
-https://nfpc.dmj.one/report?utm_source=chatgpt.com
+https://systemdesign.io/
