@@ -1,0 +1,1 @@
+var e={"Within a factor of two counts: it is the size of the number that matters.":`두 배 이내면 정답: 중요한 건 숫자의 크기입니다.`,"1 day ≈ 100,000 s":`1일 ≈ 100,000초`,"1M requests a day ≈ 12 / s":`하루 100만 요청 ≈ 12 / 초`,"1 MB × 1 million = 1 TB":`1MB × 100만 = 1TB`,"peak ≈ 2–3× the average":`피크 ≈ 평균의 2–3배`};export{e as default};

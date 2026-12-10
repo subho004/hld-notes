@@ -1,0 +1,1 @@
+var e={"These are sums, not estimates: within about 25% counts.":`これは見積もりではなく計算です：25% 程度以内なら正解。`,"1 year = 8,760 hours":`1 年 = 8,760 時間`,"in a chain: multiply the availabilities":`直列：可用性を掛け合わせる`,"in parallel: multiply the downtimes":`並列：停止時間を掛け合わせる`,"99.9% → 43 min a month, 8.8 h a year":`99.9% → 月 43 分、年 8.8 時間`};export{e as default};

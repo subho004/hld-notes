@@ -1,0 +1,1 @@
+var e={"These are sums, not estimates: within about 25% counts.":`這些是算術，不是估算：誤差在 25% 左右以內算對。`,"average = hits × 1 ms + misses × 20 ms":`平均 = 命中 × 1 毫秒 + 未命中 × 20 毫秒`,"at least one slow = 1 − 0.99ⁿ":`至少一個慢 = 1 − 0.99ⁿ`,"light in fibre ≈ 200 km per ms":`光在光纖中 ≈ 每毫秒 200 公里`,"aim for 60–70% busy at peak":`目標是尖峰時 60–70% 忙碌度`};export{e as default};

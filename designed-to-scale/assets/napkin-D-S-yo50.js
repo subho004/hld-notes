@@ -1,0 +1,1 @@
+var e={"Within a factor of two counts: it is the size of the number that matters.":`الإجابة ضمن ضعفين مقبولة: المهم هو حجم الرقم.`,"1 day ≈ 100,000 s":`اليوم ≈ 100,000 ث`,"1M requests a day ≈ 12 / s":`مليون طلب يوميًا ≈ 12 / ث`,"1 MB × 1 million = 1 TB":`1 MB × مليون = 1 TB`,"peak ≈ 2–3× the average":`الذروة ≈ 2–3 أضعاف المتوسط`};export{e as default};

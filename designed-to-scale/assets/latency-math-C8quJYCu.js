@@ -1,0 +1,1 @@
+var e={"These are sums, not estimates: within about 25% counts.":`추정이 아니라 계산입니다: 약 25% 이내면 정답.`,"average = hits × 1 ms + misses × 20 ms":`평균 = 적중 × 1ms + 실패 × 20ms`,"at least one slow = 1 − 0.99ⁿ":`하나라도 느릴 확률 = 1 − 0.99ⁿ`,"light in fibre ≈ 200 km per ms":`광섬유 속 빛 ≈ 1ms에 200km`,"aim for 60–70% busy at peak":`피크 사용률 60–70%를 목표로`};export{e as default};

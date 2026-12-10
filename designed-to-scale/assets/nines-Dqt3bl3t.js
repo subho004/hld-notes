@@ -1,0 +1,1 @@
+var e={"These are sums, not estimates: within about 25% counts.":`추정이 아니라 계산입니다: 약 25% 이내면 정답.`,"1 year = 8,760 hours":`1년 = 8,760시간`,"in a chain: multiply the availabilities":`직렬: 가용성을 곱한다`,"in parallel: multiply the downtimes":`병렬: 다운타임을 곱한다`,"99.9% → 43 min a month, 8.8 h a year":`99.9% → 한 달 43분, 1년 8.8시간`};export{e as default};

@@ -1,0 +1,1 @@
+var e={"These are sums, not estimates: within about 25% counts.":`これは見積もりではなく計算です：25% 程度以内なら正解。`,"average = hits × 1 ms + misses × 20 ms":`平均 = ヒット × 1 ms + ミス × 20 ms`,"at least one slow = 1 − 0.99ⁿ":`少なくとも 1 つ遅い = 1 − 0.99ⁿ`,"light in fibre ≈ 200 km per ms":`光ファイバー中の光 ≈ 1 ms あたり 200 km`,"aim for 60–70% busy at peak":`ピーク時の使用率は 60〜70% を目標に`};export{e as default};

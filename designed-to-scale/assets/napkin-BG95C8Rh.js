@@ -1,0 +1,1 @@
+var e={"Within a factor of two counts: it is the size of the number that matters.":`दो गुने के भीतर सही माना जाएगा: मायने संख्या के आकार के हैं।`,"1 day ≈ 100,000 s":`1 दिन ≈ 1,00,000 सेकंड`,"1M requests a day ≈ 12 / s":`दिन में 10 लाख अनुरोध ≈ 12 / सेकंड`,"1 MB × 1 million = 1 TB":`1 MB × 10 लाख = 1 TB`,"peak ≈ 2–3× the average":`पीक ≈ औसत का 2–3 गुना`};export{e as default};

@@ -1,0 +1,1 @@
+var e={"Within a factor of two counts: it is the size of the number that matters.":`誤差在兩倍以內就算對：重要的是數量級。`,"1 day ≈ 100,000 s":`1 天 ≈ 100,000 秒`,"1M requests a day ≈ 12 / s":`每天 100 萬次請求 ≈ 12 / 秒`,"1 MB × 1 million = 1 TB":`1 MB × 100 萬 = 1 TB`,"peak ≈ 2–3× the average":`尖峰 ≈ 平均值的 2–3 倍`};export{e as default};

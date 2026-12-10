@@ -1,0 +1,1 @@
+var e={"Within a factor of two counts: it is the size of the number that matters.":`تا ضریب دو اختلاف قبول است: بزرگی عدد است که اهمیت دارد.`,"1 day ≈ 100,000 s":`1 روز ≈ 100,000 ثانیه`,"1M requests a day ≈ 12 / s":`1 میلیون درخواست در روز ≈ 12 / ثانیه`,"1 MB × 1 million = 1 TB":`1 MB × 1 میلیون = 1 TB`,"peak ≈ 2–3× the average":`اوج ≈ 2–3 برابر میانگین`};export{e as default};

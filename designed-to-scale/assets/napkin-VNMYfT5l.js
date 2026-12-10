@@ -1,0 +1,1 @@
+var e={"Within a factor of two counts: it is the size of the number that matters.":`İki kata kadar fark sayılır: önemli olan sayının büyüklüğü.`,"1 day ≈ 100,000 s":`1 gün ≈ 100.000 sn`,"1M requests a day ≈ 12 / s":`Günde 1 milyon istek ≈ 12 / sn`,"1 MB × 1 million = 1 TB":`1 MB × 1 milyon = 1 TB`,"peak ≈ 2–3× the average":`zirve ≈ ortalamanın 2–3 katı`};export{e as default};

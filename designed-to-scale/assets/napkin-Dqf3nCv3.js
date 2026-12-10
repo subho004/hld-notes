@@ -1,0 +1,1 @@
+var e={"Within a factor of two counts: it is the size of the number that matters.":`Binnen een factor twee telt: het gaat om de orde van grootte.`,"1 day ≈ 100,000 s":`1 dag ≈ 100.000 s`,"1M requests a day ≈ 12 / s":`1 mln. verzoeken per dag ≈ 12 / s`,"1 MB × 1 million = 1 TB":`1 MB × 1 miljoen = 1 TB`,"peak ≈ 2–3× the average":`piek ≈ 2–3× het gemiddelde`};export{e as default};

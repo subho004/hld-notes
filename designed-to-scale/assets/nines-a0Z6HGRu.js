@@ -1,0 +1,1 @@
+var e={"These are sums, not estimates: within about 25% counts.":`這些是算術，不是估算：誤差在 25% 左右以內算對。`,"1 year = 8,760 hours":`1 年 = 8,760 小時`,"in a chain: multiply the availabilities":`串聯：可用性相乘`,"in parallel: multiply the downtimes":`並聯：停機時間相乘`,"99.9% → 43 min a month, 8.8 h a year":`99.9% → 每月 43 分鐘，每年 8.8 小時`};export{e as default};

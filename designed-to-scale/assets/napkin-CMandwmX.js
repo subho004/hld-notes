@@ -1,0 +1,1 @@
+var e={"Within a factor of two counts: it is the size of the number that matters.":`Entro un fattore due va bene: conta l’ordine di grandezza.`,"1 day ≈ 100,000 s":`1 giorno ≈ 100.000 s`,"1M requests a day ≈ 12 / s":`1 mln di richieste al giorno ≈ 12 / s`,"1 MB × 1 million = 1 TB":`1 MB × 1 milione = 1 TB`,"peak ≈ 2–3× the average":`picco ≈ 2–3× la media`};export{e as default};

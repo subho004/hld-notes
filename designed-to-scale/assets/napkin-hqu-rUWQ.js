@@ -1,0 +1,1 @@
+var e={"Within a factor of two counts: it is the size of the number that matters.":`תשובה בטווח של פי שניים נחשבת: מה שחשוב הוא סדר הגודל.`,"1 day ≈ 100,000 s":`יום ≈ 100,000 שנ׳`,"1M requests a day ≈ 12 / s":`מיליון בקשות ביום ≈ 12 / שנ׳`,"1 MB × 1 million = 1 TB":`1 MB × מיליון = 1 TB`,"peak ≈ 2–3× the average":`שיא ≈ פי 2–3 מהממוצע`};export{e as default};

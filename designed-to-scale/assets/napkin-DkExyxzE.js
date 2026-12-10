@@ -1,0 +1,1 @@
+var e={"Within a factor of two counts: it is the size of the number that matters.":`2 倍以内なら正解：大事なのは桁です。`,"1 day ≈ 100,000 s":`1日 ≈ 100,000 秒`,"1M requests a day ≈ 12 / s":`1 日 100 万リクエスト ≈ 12 / 秒`,"1 MB × 1 million = 1 TB":`1 MB × 100 万 = 1 TB`,"peak ≈ 2–3× the average":`ピーク ≈ 平均の 2〜3 倍`};export{e as default};
